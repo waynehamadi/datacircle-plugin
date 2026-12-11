@@ -1,5 +1,7 @@
 # Datacircle for Claude, Cursor and Gemini CLI
 
+> **datacircle is now [infracircle.dev](https://infracircle.dev): find the best bare metal servers.** Its MCP server is open, with no key: `https://infracircle.dev/mcp` ([waynehamadi/infracircle-mcp](https://github.com/waynehamadi/infracircle-mcp)). What follows is the old datacircle, kept as it was.
+
 Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website: https://datacircle.dev
 
 Our MCP server is open to anyone, with no key. This plugin adds it to Claude, Cursor or Gemini CLI: `https://api.datacircle.dev/mcp`, Streamable HTTP. It answers from the sheet. `list_apis` lists the GTM APIs on it, and `search_plans` finds their plans by API, provider or price. Each plan comes with its score, and the best come first, as on the sheet.
